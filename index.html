@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Ticket Reservation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2d89ef;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        main {
+            padding: 20px;
+        }
+        h2 {
+            color: #2d89ef;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th {
+            background-color: #2d89ef;
+            color: white;
+            padding: 10px;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+        img {
+            width: 80px;
+            height: auto;
+            border-radius: 5px;
+        }
+        .reserve-btn {
+            background-color: #28a745;
+            color: white;
+            padding: 5px 10px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .reserve-btn:hover {
+            background-color: #218838;
+        }
+        .event-details {
+            background-color: #fff;
+            padding: 15px;
+            border: 1px solid #ccc;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+        form {
+            margin-top: 20px;
+            background-color: #fff;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        form input, form select, form button {
+            display: block;
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 8px;
+            font-size: 14px;
+        }
+        form button {
+            background-color: #2d89ef;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        form button:hover {
+            background-color: #1e5bb8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Movie Ticket Reservation System</h1>
+</header>
+
+<main>
+    <!-- Ticket Table -->
+    <h2>Available Tickets</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Poster</th>
+                <th>Movie Name</th>
+                <th>Date</th>
+                <th>Time</th>
+                <th>Available Seats</th>
+                <th>Price</th>
+                <th>Reserve</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/0/0d/Avengers_Endgame_poster.jpg" alt="Avengers Endgame"></td>
+                <td>Avengers: Endgame</td>
+                <td>2025-08-05</td>
+                <td>7:00 PM</td>
+                <td>50</td>
+                <td>100</td>
+                <td><button class="reserve-btn">Reserve</button></td>
+            </tr>
+            <tr>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/7/7e/Inception_ver3.jpg" alt="Inception"></td>
+                <td>Inception</td>
+                <td>2025-08-06</td>
+                <td>5:30 PM</td>
+                <td>30</td>
+                <td>800</td>
+                <td><button class="reserve-btn">Reserve</button></td>
+            </tr>
+            <tr>
+                <td><img src="https://upload.wikimedia.org/wikipedia/en/b/bc/Interstellar_film_poster.jpg" alt="Interstellar"></td>
+                <td>Interstellar</td>
+                <td>2025-08-07</td>
+                <td>8:00 PM</td>
+                <td>20</td>
+                <td>90</td>
+                <td><button class="reserve-btn">Reserve</button></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Event Details -->
+    <div class="event-details">
+        <h2>Event Details</h2>
+        <p><strong>Location:</strong> City Cinema Hall, Main Street</p>
+        <p><strong>Facilities:</strong> Air-conditioned hall, Dolby Atmos sound, Snacks available</p>
+        <p><strong>Note:</strong> Please arrive 15 minutes before showtime.</p>
+    </div>
+
+    <!-- Reservation Form -->
+    <form>
+        <h2>Make a Reservation</h2>
+        <label for="movie">Select Movie</label>
+        <select id="movie" name="movie" required>
+            <option value="">--Choose Movie--</option>
+            <option value="avengers">Avengers: Endgame</option>
+            <option value="inception">Inception</option>
+            <option value="interstellar">Interstellar</option>
+        </select>
+
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="seats">Number of Seats</label>
+        <input type="number" id="seats" name="seats" min="1" max="10" required>
+
+        <button type="submit">Book Now</button>
+        <nav>
+            
+        </nav>
+        
+    </form>
+</main>
+<a href="index.html">Home</a>
+<a href="about.html">About Us</a>
+
+</body>
+</html>
